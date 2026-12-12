@@ -4,7 +4,7 @@ GO
 -- Usuário desfaz um bloqueio que ele mesmo fez.
 --    Não apaga a linha: só preenche dt_fim, para manter o histórico.
 --    Uso: EXEC dbo.SP_SY_DESBLOQUEAR_USUARIO @id_usuario = 2, @id_bloqueio = 3;
-CREATE PROCEDURE dbo.SP_SY_DESBLOQUEAR_USUARIO
+CREATE OR ALTER PROCEDURE dbo.SP_SY_DESBLOQUEAR_USUARIO
     @id_usuario  INT,
     @id_bloqueio INT
 AS

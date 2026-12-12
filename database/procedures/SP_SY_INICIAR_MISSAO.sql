@@ -4,7 +4,7 @@ GO
 -- Usuário abre uma missão (fica com fl_concluido = 0).
 --    Se a missão não existir, a FK do banco já barra o INSERT.
 --    Uso: EXEC dbo.SP_SY_INICIAR_MISSAO @id_usuario = 1, @id_missao = 3;
-CREATE PROCEDURE dbo.SP_SY_INICIAR_MISSAO
+CREATE OR ALTER PROCEDURE dbo.SP_SY_INICIAR_MISSAO
     @id_usuario INT,
     @id_missao  INT
 AS

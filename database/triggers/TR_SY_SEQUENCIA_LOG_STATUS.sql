@@ -2,7 +2,7 @@ USE DB_I_SEE_YOU;
 GO
 
 -- Sempre que a sequência atual mudar, grava o antes e o depois no log.
-CREATE TRIGGER dbo.TR_SY_SEQUENCIA_LOG_STATUS
+CREATE OR ALTER TRIGGER dbo.TR_SY_SEQUENCIA_LOG_STATUS
 ON dbo.TB_SY_SEQUENCIA
 AFTER UPDATE
 AS

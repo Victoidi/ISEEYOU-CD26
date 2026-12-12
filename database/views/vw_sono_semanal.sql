@@ -1,4 +1,4 @@
-USE BD_I_SEE_YOU;
+USE DB_I_SEE_YOU;
 GO
 
 CREATE OR ALTER VIEW vw_sono_semanal AS (

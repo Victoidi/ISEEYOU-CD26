@@ -3,7 +3,7 @@ GO
 
 -- Idade em anos completos a partir da data de nascimento.
 --    Uso: SELECT dbo.FN_SY_IDADE('2009-01-15');
-CREATE FUNCTION dbo.FN_SY_IDADE (@dt_nascimento DATE)
+CREATE OR ALTER FUNCTION dbo.FN_SY_IDADE (@dt_nascimento DATE)
 RETURNS INT
 AS
 BEGIN

@@ -5,7 +5,7 @@ GO
 --    O guardião só é preenchido quando alguém aceitar.
 --    tp_relacao: F família | A amigo | P parceiro | O outro
 --    Uso: EXEC dbo.SP_SY_CONVITE_CRIAR @id_usuario_monitorado = 1, @tp_relacao = 'F';
-CREATE PROCEDURE dbo.SP_SY_CONVITE_CRIAR
+CREATE OR ALTER PROCEDURE dbo.SP_SY_CONVITE_CRIAR
     @id_usuario_monitorado INT,
     @tp_relacao            CHAR(1)
 AS

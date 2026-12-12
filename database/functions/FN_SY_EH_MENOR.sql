@@ -4,7 +4,7 @@ GO
 -- Diz se o usuário é menor de idade: 1 = menor, 0 = maior, NULL = não existe.
 --    Usa a FN_SY_IDADE, então precisa ser criada depois dela.
 --    Uso: SELECT dbo.FN_SY_EH_MENOR(1);
-CREATE FUNCTION dbo.FN_SY_EH_MENOR (@id_usuario INT)
+CREATE OR ALTER FUNCTION dbo.FN_SY_EH_MENOR (@id_usuario INT)
 RETURNS BIT
 AS
 BEGIN
